@@ -1,2 +1,0 @@
-# mahito
-snake
